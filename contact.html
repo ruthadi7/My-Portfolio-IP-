@@ -1,67 +1,128 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Contact Me</title>
+    <title>Contact Me - Ruth Aynadis Gashaw</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>Contact Me</h1>
+<header>
 
-<nav>
-    <a href="index.html">Home</a> |
-    <a href="about.html">About Me</a> |
-    <a href="skills.html">Skills & Education</a> |
-    <a href="projects.html">Projects</a> |
-    <a href="media.html">Media & Interests</a> |
+    <h1>Contact Me</h1>
 
-</nav>
-<h2>Contact Information</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="skills.html">Skills & Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="media.html">Media & Interests</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-<p>
-Email:
-<a href="gashawruth@gmail.com">
-gashawruth@gmail.com
-</a>
-</p>
-<form>
+</header>
 
-<fieldset>
+<main>
 
-<legend>Personal Information</legend>
+    <section>
 
-<label>Full Name:</label>
-<input type="text" required><br><br>
+        <h2>Contact Information</h2>
 
-<label>Email:</label>
-<input type="email" required><br><br>
+        <p>
+            Email:
+            <a href="mailto:gashawruth@gmail.com">
+                gashawruth@gmail.com
+            </a>
+        </p>
 
-<label>Phone:</label>
-<input type="tel"><br><br>
+        <p>
+            Feel free to contact me regarding academic projects,
+            software development, technology discussions, or collaboration opportunities.
+        </p>
 
-<label>Your Message:</label><br>
-<textarea rows="5" cols="40"></textarea><br><br>
+    </section>
 
-<label>Favorite Technology:</label>
+    <section>
 
-<select>
-<option>Programming</option>
-<option>Cybersecurity</option>
-<option>Networking</option>
-<option>Database</option>
-</select>
+        <h2>Send Me a Message</h2>
 
-<br><br>
+        <form>
 
-<input type="submit" value="Send Message">
-<input type="reset" value="Clear">
+            <fieldset>
 
-</fieldset>
+                <legend>Personal Information</legend>
 
-</form>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone">
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" rows="5"></textarea>
+
+                <label for="technology">Favorite Technology:</label>
+
+                <select id="technology">
+
+                    <option>Programming</option>
+                    <option>Cybersecurity</option>
+                    <option>Networking</option>
+                    <option>Database</option>
+
+                </select>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Website Feedback</legend>
+
+                <label for="rating">
+                    How would you rate my portfolio?
+                </label>
+
+                <select id="rating">
+
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Needs Improvement</option>
+
+                </select>
+
+                <label for="suggestions">
+                    Suggestions:
+                </label>
+
+                <textarea
+                    id="suggestions"
+                    rows="4"></textarea>
+
+            </fieldset>
+
+            <input type="submit" value="Send Message">
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+    </section>
+
+</main>
 
 <footer>
-    <p>© 2026 Ruth Aynadis Gashaw</p>
-    <a href="contact.html">Contact</a>
+
+    <p>&copy; 2026 Ruth Aynadis Gashaw</p>
+
+    <p>
+        Software Engineering Student
+    </p>
+
+    <a href="contact.html">Contact Me</a>
+
 </footer>
 
 </body>
